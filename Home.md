@@ -59,7 +59,9 @@ Linktekst (en alternatieve tekst voor afbeeldingen, indien gebruikt als links) d
 
 ### Oplossing voor dit probleem:
 
+Je kan het fixen bij [aria-label= naam] te toevoegen aan de [a] element.
 
+<a href="twitter.com" aria-label="twitter"></a>
 
 
 ### 5. Achtergrond- en voorgrondkleuren hebben onvoldoende contrastverhouding:
