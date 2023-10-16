@@ -27,12 +27,18 @@ Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan a
 ### Oplossing voor dit probleem:
 
 
-
 ### 2. Images-elementen hebben geen [alt]-attributen:
 
 Informatieve elementen moeten gericht zijn op korte, beschrijvende alternatieve tekst. Decoratieve elementen kunnen worden genegeerd met een leeg alt-attribuut.
 
 ![Screenshot 2023-10-16 115614](https://github.com/Abeeryu/all-human-wcag-audit/assets/144008500/01b71578-aea8-4ddc-af0b-55be96d180a7)
+
+### Oplossing voor dit probleem:
+
+Een alt-attribuut gebruiken, bijvoorbeeld:
+
+<img alt="drawing of a cat" src="...">
+
 
 ### 3. <frame>- of <iframe>-elementen hebben geen titel:
 
@@ -40,17 +46,32 @@ Gebruikers van schermlezers vertrouwen op frametitels om de inhoud van frames te
 
 ![Screenshot 2023-10-16 115630](https://github.com/Abeeryu/all-human-wcag-audit/assets/144008500/43d53857-b186-41a5-9f5f-f8919afb76f8)
 
+Je kan een titelattribuut aan een frame-element toevoegen, Bijvoorbeeld:
+
+<iframe ... title="myFrame"> frame body </iframe>
+
+
 ### 4. links hebben geen herkenbare naam:
 
 Linktekst (en alternatieve tekst voor afbeeldingen, indien gebruikt als links) die waarneembaar, uniek en focusbaar is, verbetert de navigatie-ervaring voor gebruikers van schermlezers.
 
 ![Screenshot 2023-10-16 115649](https://github.com/Abeeryu/all-human-wcag-audit/assets/144008500/cf937934-cb27-467f-bc22-35f222a14341)
 
+### Oplossing voor dit probleem:
+
+
+
+
 ### 5. Achtergrond- en voorgrondkleuren hebben onvoldoende contrastverhouding:
 
 Low-contrast text is difficult or impossible for many users to read.
 
 ![Screenshot 2023-10-16 115703](https://github.com/Abeeryu/all-human-wcag-audit/assets/144008500/a714454d-6be5-491d-addd-738de0d24d54)
+
+### Oplossing voor dit probleem:
+
+Zorg voor een kleurcontrast van minimaal 4,5:1 voor kleine tekst of 3:1 voor grote tekst, zelfs als tekst deel uitmaakt van een afbeelding. Grote tekst is in de vereisten gedefinieerd als 18pt (24 CSS-pixels) of 14pt vet (19 CSS-pixels).
+
 
 
 
