@@ -73,3 +73,35 @@ Low-contrast text is difficult or impossible for many users to read.
 ### Oplossing voor dit probleem:
 
 Zorg voor een kleurcontrast van minimaal 4,5:1 voor kleine tekst of 3:1 voor grote tekst, zelfs als tekst deel uitmaakt van een afbeelding. Grote tekst is in de vereisten gedefinieerd als 18pt (24 CSS-pixels) of 14pt vet (19 CSS-pixels).
+
+
+## Handmatige Test:
+
+Een handmatige tests die in lighthouse worden genoemd:
+
+![Screenshot 2023-10-19 222607](https://github.com/Abeeryu/all-human-wcag-audit/assets/144008500/996ac39a-c4c8-4000-a037-ddee953a7eb3)
+
+### Keyboard navigatie test:
+
+Ik heb een keyboard navigatie gedaan en het werkt goed. Als je de tabtoets alleen gebruikt wordt, woorden alleen de buttons genoemd dus niet de lijst items.
+
+Ik heb {Tab} geklikt om door interactieve elementen op een webpagina te navigeren (links, knoppen, velden voor het invoeren van tekst, enz.).
+
+### Screen reader test:
+
+Het werkt goed. Alles wordt op volgorde voorgelezen.
+
+### Interactive elements test:
+
+In de navigatie als je met de mouse aan de buttom doet, dan verschijnt een line daaronder. Hier zie je dat de hoever werkt goed bij alle buttons.
+
+![Screenshot 2023-10-19 231716](https://github.com/Abeeryu/all-human-wcag-audit/assets/144008500/2010ab75-e12e-4ee6-ac91-dae8b85ea4f8)
+
+Ook bij een andere buttons zie je verandering in de achtergrond kleur van de button.
+
+![Screenshot 2023-10-19 231728](https://github.com/Abeeryu/all-human-wcag-audit/assets/144008500/6a825104-c603-49df-a0e2-c53cc371bf70)
+
+
+### Heading en landmarks test:
+
+De pagina heeft een goede semantische stuctuur. Het begint met h1, h2 enzovoort.
