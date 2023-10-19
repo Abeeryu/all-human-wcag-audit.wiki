@@ -26,6 +26,8 @@ Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan a
 
 ### Oplossing voor dit probleem:
 
+<button id="text">Name</button>
+
 
 ### 2. Images-elementen hebben geen [alt]-attributen:
 
@@ -37,7 +39,7 @@ Informatieve elementen moeten gericht zijn op korte, beschrijvende alternatieve 
 
 Een alt-attribuut gebruiken, bijvoorbeeld:
 
-<img alt="drawing of a cat" src="...">
+<img src="photo.jpg" alt="Person">
 
 
 ### 3. <frame>- of <iframe>-elementen hebben geen titel:
@@ -48,7 +50,7 @@ Gebruikers van schermlezers vertrouwen op frametitels om de inhoud van frames te
 
 Je kan een titelattribuut aan een frame-element toevoegen, Bijvoorbeeld:
 
-<iframe ... title="myFrame"> frame body </iframe>
+<iframe title="hello" src="#"></iframe>
 
 
 ### 4. links hebben geen herkenbare naam:
