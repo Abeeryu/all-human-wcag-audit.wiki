@@ -1,4 +1,4 @@
-# WCAG-Audit: Light House:
+Light House Test:
 
 Ik heb de websites van Ikea, C&A en Amazon getest en het resultaat is as volgt:
 
@@ -73,13 +73,3 @@ Low-contrast text is difficult or impossible for many users to read.
 ### Oplossing voor dit probleem:
 
 Zorg voor een kleurcontrast van minimaal 4,5:1 voor kleine tekst of 3:1 voor grote tekst, zelfs als tekst deel uitmaakt van een afbeelding. Grote tekst is in de vereisten gedefinieerd als 18pt (24 CSS-pixels) of 14pt vet (19 CSS-pixels).
-
-
-
-## Handmatige Test:
-
-### Keyboard navigatie test:
-
-Ik heb een keyboard navigatie gedaan en het werkt goed.
-
-Ik heb {Tab} geklikt om door interactieve elementen op een webpagina te navigeren (links, knoppen, velden voor het invoeren van tekst, enz.).
