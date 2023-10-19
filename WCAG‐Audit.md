@@ -1,4 +1,4 @@
-# WCAG-Audit:
+# WCAG-Audit: Light House:
 
 Ik heb de websites van Ikea, C&A en Amazon getest en het resultaat is as volgt:
 
