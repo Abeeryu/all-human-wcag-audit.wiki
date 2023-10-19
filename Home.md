@@ -76,5 +76,10 @@ Zorg voor een kleurcontrast van minimaal 4,5:1 voor kleine tekst of 3:1 voor gro
 
 
 
+## Handmatige Test:
 
+### Keyboard navigatie test:
 
+Ik heb een keyboard navigatie gedaan en het werkt goed.
+
+Ik heb {Tab} geklikt om door interactieve elementen op een webpagina te navigeren (links, knoppen, velden voor het invoeren van tekst, enz.).
