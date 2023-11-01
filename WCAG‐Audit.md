@@ -1,4 +1,4 @@
-Light House Test:
+## Light House Test:
 
 Ik heb de websites van Ikea, C&A en Amazon getest en het resultaat is as volgt:
 
