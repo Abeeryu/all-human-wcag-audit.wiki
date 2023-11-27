@@ -26,7 +26,7 @@ Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan a
 
 ### Oplossing voor dit probleem:
 
-<button id="text">Name</button>
+/<button id="text">Name</button>/
 
 
 ### 2. Images-elementen hebben geen [alt]-attributen:
