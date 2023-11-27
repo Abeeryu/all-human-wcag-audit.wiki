@@ -95,7 +95,7 @@ Ik heb een keyboard navigatie gedaan en het werkt goed. Als je de tabtoets allee
 
 Ik heb {Tab} geklikt om door interactieve elementen op een webpagina te navigeren (links, knoppen, velden voor het invoeren van tekst, enz.).
 
-### Screen reader test:
+### Screen reader test: NVDA Test:
 
 Het werkt goed. Alles wordt op volgorde voorgelezen.
 
