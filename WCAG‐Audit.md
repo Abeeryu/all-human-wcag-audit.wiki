@@ -18,7 +18,9 @@ Ik heb de websites van Ikea, C&A en Amazon getest en het resultaat is as volgt:
 
 Ik heb de website van C&A gekozen, omdat het het lagere test resultaat heb. Ik heb die errors gevonden:
 
-### 1. Knoppen hebben geen toegankelijke naam:
+# Errors die ik heb gevonden:
+
+## 1. Knoppen hebben geen toegankelijke naam:
 
 Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als 'knop', waardoor deze onbruikbaar wordt voor gebruikers die afhankelijk zijn van schermlezers.
 
@@ -26,8 +28,9 @@ Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan a
 
 ### Oplossing voor dit probleem:
 
-/<button id="text">Name</button>/
-
+```
+<button id="text">Name</button>
+```
 
 ### 2. Images-elementen hebben geen [alt]-attributen:
 
@@ -39,8 +42,9 @@ Informatieve elementen moeten gericht zijn op korte, beschrijvende alternatieve 
 
 Een alt-attribuut gebruiken, bijvoorbeeld:
 
+```
 <img src="photo.jpg" alt="Person">
-
+```
 
 ### 3. <frame>- of <iframe>-elementen hebben geen titel:
 
@@ -50,8 +54,9 @@ Gebruikers van schermlezers vertrouwen op frametitels om de inhoud van frames te
 
 Je kan een titelattribuut aan een frame-element toevoegen, Bijvoorbeeld:
 
+```
 <iframe title="hello" src="#"></iframe>
-
+```
 
 ### 4. links hebben geen herkenbare naam:
 
@@ -63,8 +68,9 @@ Linktekst (en alternatieve tekst voor afbeeldingen, indien gebruikt als links) d
 
 Je kan het fixen bij [aria-label= naam] te toevoegen aan de [a] element.
 
+```
 <a href="twitter.com" aria-label="twitter"></a>
-
+```
 
 ### 5. Achtergrond- en voorgrondkleuren hebben onvoldoende contrastverhouding:
 
@@ -99,7 +105,7 @@ In de navigatie als je met de mouse aan de buttom doet, dan verschijnt een line 
 
 ![Screenshot 2023-10-19 231716](https://github.com/Abeeryu/all-human-wcag-audit/assets/144008500/2010ab75-e12e-4ee6-ac91-dae8b85ea4f8)
 
-Ook bij een andere buttons zie je verandering in de achtergrond kleur van de button.
+Ook bij een andere buttons als je aan de button hoevert, zie je verandering in de achtergrond kleur van de button.
 
 ![Screenshot 2023-10-19 231728](https://github.com/Abeeryu/all-human-wcag-audit/assets/144008500/6a825104-c603-49df-a0e2-c53cc371bf70)
 
